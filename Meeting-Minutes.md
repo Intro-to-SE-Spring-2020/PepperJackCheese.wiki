@@ -1,4 +1,7 @@
 Hello! All of our meeting minutes on this page. Each meeting will be labelled based on date.
 
-## 2/11/2019
+## 2/11/2020
 Today we are just getting more familiar with the MERN fullstack. This involves installing the software needed to run the code, as well as learning how the four languages are connected. We are also connecting our Mongo database to the react sever.
+
+## 2/18/2020
+Today we got started on the general feed page, the login page, and the sign up page. By next week we should have a core function (posting) done and major progress of a different function (Accounts).
