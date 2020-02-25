@@ -5,3 +5,6 @@ Today we are just getting more familiar with the MERN fullstack. This involves i
 
 ## 2/18/2020
 Today we got started on the general feed page, the login page, and the sign up page. By next week we should have a core function (posting) done and major progress of a different function (Accounts).
+
+## 2/20/2020
+Today we met to discuss our progress on the pages. The back end is completed and what we had left to do was the front end, as well as connecting the front end to the back end.
