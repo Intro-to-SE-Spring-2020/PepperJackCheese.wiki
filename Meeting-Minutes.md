@@ -10,4 +10,7 @@ Today we got started on the general feed page, the login page, and the sign up p
 Today we met to discuss our progress on the pages. The back end is completed and what we had left to do was the front end, as well as connecting the front end to the back end.
 
 ## 2/25/2020
-Today we finished the requirements for sprint 2 and discussed milestones for sprint 3. We would like to have the complete functions polished and add the rest of the core functions to the website.
+Today we finished the requirements for sprint 2 and discussed milestones for sprint 3. We would like to have the complete functions polished and add the rest of the core functions to the website.  
+
+## 3/3/2020  
+Today we assigned ourselves to new features for sprint 3.  
