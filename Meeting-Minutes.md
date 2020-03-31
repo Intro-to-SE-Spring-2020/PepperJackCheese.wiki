@@ -14,3 +14,9 @@ Today we finished the requirements for sprint 2 and discussed milestones for spr
 
 ## 3/3/2020  
 Today we assigned ourselves to new features for sprint 3.  
+
+## 3/24/2020
+Today we met virtually after spring break. We discussed the status of our project, and went on to continue working on it
+
+## from there to now
+Since we are unable to meet in person anymore, we mainly communicate through a group messaging chat to check the progress of each person's assignment and ask for help.
