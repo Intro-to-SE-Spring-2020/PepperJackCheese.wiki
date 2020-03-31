@@ -1,3 +1,3 @@
 ### Here is where we will store our class diagrams
-## 1st  Fist class diagram.  
+## 1st class diagram.  
 ![Imgur](https://i.imgur.com/yzEiJDa.png)
